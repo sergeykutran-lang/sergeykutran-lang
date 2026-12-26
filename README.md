@@ -1,8 +1,20 @@
-# Sergey Kutran | Remote IT support & automation
+# Sergey Kutran | Windows Server & DevOps Engineer
 
 I help small businesses keep their servers, business applications and support desks running. I work remotely from Russia with teams in Russia and the UAE, including Russian-speaking staff in Dubai.
 
 For monthly support, we agree on the systems I maintain, support hours in your time zone and who handles physical work on site. For a one-off project, we start with a specific test that tells us whether the problem is solved.
+
+## [Infrastructure and DevOps portfolio](https://zeadmin.ru/en/expertise/)
+
+I have worked in IT since 2009, including supporting a distributed network of over 90 stores. Since 2019 I have led my own practice. I work with Windows Server, Active Directory, RDS, Linux, virtualisation and monitoring.
+
+### [PROFISTART · Windows Server and remote sessions](https://zeadmin.ru/en/cases/rdp-1c-office/)
+
+When 1C reports froze, our team checked server load, concurrent sessions and background jobs. After tuning, we repeated the same operations in several sessions at the same time.
+
+### [ZEADMIN · Release checks and rollback](https://zeadmin.ru/en/blog/website-release-rollback/)
+
+Our website release workflow compares live files with a baseline, verifies a backup and checks deployed files against the release manifest. Rollback stops on conflicting changes. We test the form separately because matching file hashes cannot prove that a request reaches its destination.
 
 ## Selected engineering projects
 
