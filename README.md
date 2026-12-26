@@ -16,6 +16,13 @@ When 1C reports froze, our team checked server load, concurrent sessions and bac
 
 Our website release workflow compares live files with a baseline, verifies a backup and checks deployed files against the release manifest. Rollback stops on conflicting changes. We test the form separately because matching file hashes cannot prove that a request reaches its destination.
 
+## [Remote IT management](https://zeadmin.ru/en/expertise/#practice)
+
+I set priorities with clients, assign work to engineers and verify the outcome with staff. Two examples show how we decide what to test.
+
+* [NMT · Asterisk and SIP](https://zeadmin.ru/en/cases/nmt-asterisk-telephony/) · We set up extensions, a voice menu and queues. We check where a call goes if all agents are busy or the office is closed.
+* [Parts selection · 1C integration](https://zeadmin.ru/en/cases/ai-parts-selection/) · We built a service that matches parts against supplier offers. A buyer reviews ambiguous matches before making a decision.
+
 ## Selected engineering projects
 
 ### [GARANT TRANS · Branch connectivity](https://zeadmin.ru/en/cases/vpn-branches-business/)
